@@ -1,0 +1,14 @@
+- name: Network services
+  hosts: allhosts
+  become: yes
+  gather_facts: yes
+  roles:
+    - network/dns-bind
+
+- name: VPN servers
+  hosts: allhosts
+  become: yes
+  gather_facts: yes
+  roles:
+    - network/vpn-wireguard
+#    - network/vpn-openvpn
